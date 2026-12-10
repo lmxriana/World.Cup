@@ -1,6 +1,6 @@
 {
 	"Name": "",
-	"Version": 1796531594,
+	"Version": 1796944460,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "",
 	"Tiers": [
@@ -4541,7 +4541,6 @@
 			"SurvivorIndvPerkBans": [
 				"21",
 				"34",
-				"38",
 				"39",
 				"44",
 				"56",
