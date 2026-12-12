@@ -1,6 +1,6 @@
 {
 	"Name": "World Cup",
-	"Version": 1796947932,
+	"Version": 1797086235,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "",
 	"Tiers": [
@@ -3989,7 +3989,12 @@
 				"128",
 				"36"
 			],
-			"SurvivorComboPerkBans": [],
+			"SurvivorComboPerkBans": [
+				[
+					"101",
+					"246"
+				]
+			],
 			"SurvivorWhitelistedPerks": [],
 			"SurvivorWhitelistedComboPerks": [],
 			"KillerWhitelistedPerks": [],
